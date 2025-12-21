@@ -12,6 +12,8 @@ def index(sort: Optional[str]=None, limit: int = 10, published: bool = True):
 # To specify type we can use type hinting
 # Route matching is done in order of definition (top to bottom)
 # Route with hardcoded paths should have higher precedence than those with dynamic path params, to acheive this we define hard-coded path first
+# Entities can be defined using sqlalchemy models
+# Schemas are defined using Pydantic models but they are COs and DTOs
 
 class BlogModel(BaseModel):
     title: str
